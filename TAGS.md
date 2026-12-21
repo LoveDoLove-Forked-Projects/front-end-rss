@@ -1,6 +1,6 @@
 > 提示：只是根据文章标题简单匹配分类
 
-:alarm_clock: 更新时间: 2026-12-18 15:26:21。[文章来源](/README.md)
+:alarm_clock: 更新时间: 2026-12-22 01:36:49。[文章来源](/README.md)
 
 ## 文章分类
 
@@ -508,6 +508,7 @@
 
 
 
+- [【张鑫旭-鑫空间-鑫生活】Observer家族新成员之CPU压力监测PressureObserver](https://www.zhangxinxu.com/wordpress/2026/12/cpu-pressure-observer/)
 - [【Node-Weekly】A-proposal-that-could-double-Node-HTTP-server-throughput](https://nodeweekly.com/issues/651)
 - [【JavaScript-Weekly】Why-ESLint-isn't-being-rewritten-in-Rust](https://javascriptweekly.com/issues/814)
 - [【JavaScript-Weekly】A-month-with-JavaScript-off-by-default](https://javascriptweekly.com/issues/813)
@@ -517,7 +518,6 @@
 - [【JavaScript-Weekly】Rebuilding-the-original-GTA-engine-in-JavaScript](https://javascriptweekly.com/issues/808)&nbsp;&nbsp;[📖](https://fed.chanceyu.com?id=d655da83b3a9fcd1ac739670dd32004c)
 - [【Nodejs技术栈】太猛了！尤雨溪团队推出-Rust-版-TS-编译器，最高快-8-倍，OpenClaw-已换用！](http://mp.weixin.qq.com/s?__biz=MzIyNDU2NTc5Mw==&mid=2247525206&idx=1&sn=66500d5cbfa550d05dcdb23017af21c7&chksm=e94a5dd514b4dde5fb312190237bf132a4fcf3fb2e228913fecd8bd2cc66c7b1999f8de16478&scene=0#rd)&nbsp;&nbsp;[📖](https://fed.chanceyu.com?id=14e39bc340f475ef8e93d21732d4908a)
 - [【Nodejs技术栈】微软用-Go-重写-TypeScript，Rust-来踢馆了，还是-AI-写的！](http://mp.weixin.qq.com/s?__biz=MzIyNDU2NTc5Mw==&mid=2247525175&idx=1&sn=63b96bd12318668735c201f956bcf91f&chksm=e97fa56f33cba4ad777aef0890bef8857bf8efe4b2510a4f5bce1054436f230def1e4eb8513e&scene=0#rd)&nbsp;&nbsp;[📖](https://fed.chanceyu.com?id=f6393c461280b0f0dcdbfdeff63bc719)
-- [【JavaScript-Weekly】The-up-to-8x-faster-Rust-port-of-TypeScript](https://javascriptweekly.com/issues/807)&nbsp;&nbsp;[📖](https://fed.chanceyu.com?id=6ebe70290d09191d0d8e6f38eb9c3a5d)
 - [查看更多 >](/details/tags/server.md)
 
 <div align="right"><a href="#文章分类">⬆&nbsp;返回顶部</a></div>
@@ -584,6 +584,7 @@
 
 
 
+- [【张鑫旭-鑫空间-鑫生活】Observer家族新成员之CPU压力监测PressureObserver](https://www.zhangxinxu.com/wordpress/2026/12/cpu-pressure-observer/)
 - [【阮一峰的网络日志】科技爱好者周刊（第-424-期）：Awesome-仓库不再-awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html)
 - [【Node-Weekly】What-happened-to-Node-in-2026](https://nodeweekly.com/issues/652)
 - [【张鑫旭-鑫空间-鑫生活】查漏补缺，今日学习CacheStorage和navigator.storage](https://www.zhangxinxu.com/wordpress/2026/12/cachestorage-navigator-storage/)
@@ -593,7 +594,6 @@
 - [【张鑫旭-鑫空间-鑫生活】Loading-Lazy懒加载终于可以用在音视频上啦](https://www.zhangxinxu.com/wordpress/2026/12/loading-lazy-video-audio/)
 - [【JavaScript-Weekly】Why-ESLint-isn't-being-rewritten-in-Rust](https://javascriptweekly.com/issues/814)
 - [【阮一峰的网络日志】科技爱好者周刊（第-422-期）：Anthropic-员工如何看待-AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html)
-- [【Node-Weekly】Why-Node's-event-loop-monitor-can-miss-a-3-second-stall](https://nodeweekly.com/issues/650)
 - [查看更多 >](/details/tags/other.md)
 
 <div align="right"><a href="#文章分类">⬆&nbsp;返回顶部</a></div>
