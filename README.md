@@ -14,7 +14,7 @@
 
 [![](https://github.com/ChanceYu/front-end-rss/actions/workflows/server.yml/badge.svg)](https://github.com/ChanceYu/front-end-rss/actions/workflows/server.yml)
 
-:alarm_clock: 更新时间: 2026-12-22 01:36:48，:rocket: 更新条数: +1， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-22 21:04:20，:rocket: 更新条数: +1， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
 
 ## 开源推荐
 
@@ -25,7 +25,7 @@
 ## 文章来源
 
 - [Node-Weekly](#node-weekly)  
-- [JavaScript-Weekly](#javascript-weekly)  
+- [JavaScript-Weekly](#javascript-weekly)![](/assets/dot.png)   
 - [前端早读课](#前端早读课)  
 - [前端大全](#前端大全)  
 - [前端之巅](#前端之巅)  
@@ -37,7 +37,7 @@
 - [前端从进阶到入院](#前端从进阶到入院)  
 - [前端侦探](#前端侦探)  
 - [淘系前端团队](#淘系前端团队)  
-- [张鑫旭-鑫空间-鑫生活](#张鑫旭-鑫空间-鑫生活)![](/assets/dot.png)   
+- [张鑫旭-鑫空间-鑫生活](#张鑫旭-鑫空间-鑫生活)  
 - [阮一峰的网络日志](#阮一峰的网络日志)  
 - [凹凸实验室](#凹凸实验室)  
 - [风痕·術&amp;思](#风痕·術&amp;思)  
@@ -72,6 +72,7 @@
 </summary>
 
 
+- [2026-12-22-Bun-1.5-compiles-JavaScript-to-machine-code](https://javascriptweekly.com/issues/816) ![](/assets/new.png) 
 - [2026-12-15-Vite-finally-beats-webpack-in-the-State-of-JS](https://javascriptweekly.com/issues/815) 
 - [2026-12-08-Why-ESLint-isn't-being-rewritten-in-Rust](https://javascriptweekly.com/issues/814) 
 - [2026-12-01-A-month-with-JavaScript-off-by-default](https://javascriptweekly.com/issues/813) 
@@ -81,7 +82,6 @@
 - [2026-11-03-What-Claude-spends-building-with-12-JavaScript-stacks](https://javascriptweekly.com/issues/809)&nbsp;&nbsp;[📖](https://fed.chanceyu.com?id=d5fb739abea478259c006d7dfe0ad1e3)  
 - [2026-10-27-Rebuilding-the-original-GTA-engine-in-JavaScript](https://javascriptweekly.com/issues/808)&nbsp;&nbsp;[📖](https://fed.chanceyu.com?id=d655da83b3a9fcd1ac739670dd32004c)  
 - [2026-10-20-The-up-to-8x-faster-Rust-port-of-TypeScript](https://javascriptweekly.com/issues/807)&nbsp;&nbsp;[📖](https://fed.chanceyu.com?id=6ebe70290d09191d0d8e6f38eb9c3a5d)  
-- [2026-10-13-Ryan-Dahl:-'Why-reimplement-Node?-It-works.'](https://javascriptweekly.com/issues/806)&nbsp;&nbsp;[📖](https://fed.chanceyu.com?id=291289c051d68b6dc587d63531279913)  
 - [查看更多 >](/details/JavaScript-Weekly.md)
 
 <div align="right"><a href="#文章来源">⬆&nbsp;返回顶部</a></div>
@@ -324,7 +324,7 @@
 </summary>
 
 
-- [2026-12-21-Observer家族新成员之CPU压力监测PressureObserver](https://www.zhangxinxu.com/wordpress/2026/12/cpu-pressure-observer/) ![](/assets/new.png) 
+- [2026-12-21-Observer家族新成员之CPU压力监测PressureObserver](https://www.zhangxinxu.com/wordpress/2026/12/cpu-pressure-observer/) 
 - [2026-12-15-查漏补缺，今日学习CacheStorage和navigator.storage](https://www.zhangxinxu.com/wordpress/2026/12/cachestorage-navigator-storage/) 
 - [2026-12-08-Loading-Lazy懒加载终于可以用在音视频上啦](https://www.zhangxinxu.com/wordpress/2026/12/loading-lazy-video-audio/) 
 - [2026-11-27-第一次使用AI-+-Figma-MCP开发网页小结](https://www.zhangxinxu.com/wordpress/2026/11/ai-figma-mcp/) 

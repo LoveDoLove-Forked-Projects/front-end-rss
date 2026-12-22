@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-22 01:36:49。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-22 21:04:20。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 前端进阶
 
@@ -7,6 +7,7 @@
 
 
 
+- [2026-12-22-Bun-1.5-compiles-JavaScript-to-machine-code](https://javascriptweekly.com/issues/816) 
 - [2026-12-10-A-proposal-that-could-double-Node-HTTP-server-throughput](https://nodeweekly.com/issues/651) 
 - [2026-12-01-A-month-with-JavaScript-off-by-default](https://javascriptweekly.com/issues/813) 
 - [2026-11-26-一次-FDE-实践，预见架构升级-B/S--&gt;-A/S](https://fenghen.me/posts/2026/11/26/fde-as-architecture/) 
