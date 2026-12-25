@@ -1,6 +1,6 @@
 > 提示：只是根据文章标题简单匹配分类
 
-:alarm_clock: 更新时间: 2026-12-22 21:04:20。[文章来源](/README.md)
+:alarm_clock: 更新时间: 2026-12-25 11:39:59。[文章来源](/README.md)
 
 ## 文章分类
 
@@ -584,6 +584,7 @@
 
 
 
+- [【阮一峰的网络日志】科技爱好者周刊（第-425-期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html)
 - [【JavaScript-Weekly】Bun-1.5-compiles-JavaScript-to-machine-code](https://javascriptweekly.com/issues/816)
 - [【张鑫旭-鑫空间-鑫生活】Observer家族新成员之CPU压力监测PressureObserver](https://www.zhangxinxu.com/wordpress/2026/12/cpu-pressure-observer/)
 - [【阮一峰的网络日志】科技爱好者周刊（第-424-期）：Awesome-仓库不再-awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html)
@@ -593,7 +594,6 @@
 - [【阮一峰的网络日志】科技爱好者周刊（第-423-期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html)
 - [【Node-Weekly】A-proposal-that-could-double-Node-HTTP-server-throughput](https://nodeweekly.com/issues/651)
 - [【张鑫旭-鑫空间-鑫生活】Loading-Lazy懒加载终于可以用在音视频上啦](https://www.zhangxinxu.com/wordpress/2026/12/loading-lazy-video-audio/)
-- [【JavaScript-Weekly】Why-ESLint-isn't-being-rewritten-in-Rust](https://javascriptweekly.com/issues/814)
 - [查看更多 >](/details/tags/other.md)
 
 <div align="right"><a href="#文章分类">⬆&nbsp;返回顶部</a></div>

@@ -1,10 +1,11 @@
-:alarm_clock: 更新时间: 2026-12-22 21:04:20。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-25 11:39:59。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 其它
 
 
 
 
+- [2026-12-25-科技爱好者周刊（第-425-期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html) 
 - [2026-12-22-Bun-1.5-compiles-JavaScript-to-machine-code](https://javascriptweekly.com/issues/816) 
 - [2026-12-21-Observer家族新成员之CPU压力监测PressureObserver](https://www.zhangxinxu.com/wordpress/2026/12/cpu-pressure-observer/) 
 - [2026-12-18-科技爱好者周刊（第-424-期）：Awesome-仓库不再-awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html) 
