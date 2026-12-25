@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-25T03:39:59.628Z</updated>
+    <updated>2026-12-25T11:11:39.992Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -14,6 +14,13 @@
     <subtitle>订阅最新热门前端技术文章</subtitle>
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
+    <entry>
+        <title type="html"><![CDATA[苍天有眼，困扰了十几年的iOS键盘fixed定位问题终于有解了]]></title>
+        <id>https://www.zhangxinxu.com/wordpress/2026/12/interactive-widget-keyboard-inset-height/</id>
+        <link href="https://www.zhangxinxu.com/wordpress/2026/12/interactive-widget-keyboard-inset-height/"/>
+        <updated>2026-12-25T00:00:00.000Z</updated>
+        <published>2026-12-25T00:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Bun 1.5 compiles JavaScript to machine code]]></title>
         <id>https://javascriptweekly.com/issues/816</id>
@@ -356,12 +363,5 @@
         <link href="http://mp.weixin.qq.com/s?__biz=MzIyNDU2NTc5Mw==&amp;mid=2247525045&amp;idx=1&amp;sn=9861751b3ca70a282de0212dbba10da4&amp;chksm=e956ef5582d39de3505b62e4ec744635e9bcc6fad03b824c88c169428173dd1438c852aedf3e&amp;scene=0#rd"/>
         <updated>2026-10-10T00:00:00.000Z</updated>
         <published>2026-10-10T00:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[突发！Deno 全员加入 Cloudflare，一年后停更！]]></title>
-        <id>http://mp.weixin.qq.com/s?__biz=MzIyNDU2NTc5Mw==&amp;mid=2247525038&amp;idx=1&amp;sn=cfb6a97a3fbeed402610cd5a9f23c92c&amp;chksm=e9a954cfe088590d2f903768042781c3bfa49774bf6942ca08c8a8c3212a23e6e99f9f04071e&amp;scene=0#rd</id>
-        <link href="http://mp.weixin.qq.com/s?__biz=MzIyNDU2NTc5Mw==&amp;mid=2247525038&amp;idx=1&amp;sn=cfb6a97a3fbeed402610cd5a9f23c92c&amp;chksm=e9a954cfe088590d2f903768042781c3bfa49774bf6942ca08c8a8c3212a23e6e99f9f04071e&amp;scene=0#rd"/>
-        <updated>2026-10-09T00:00:00.000Z</updated>
-        <published>2026-10-09T00:00:00.000Z</published>
     </entry>
 </feed>
